@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tack för ditt meddelande till Royal Palace Hotel. Vi återkommer så snart som möjligt.">
+  <title>Tack – Royal Palace Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo-area">
+      <img src="loga.png" alt="Royal Palace Hotel logotyp">
+    </div>
+    <img class="hero-img" src="hotel.webp" alt="Royal Palace Hotel pool på kvällen">
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <span class="nav-current">Tack</span>
+      <button class="hamburger" aria-label="Öppna meny" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Välkommen</a></li>
+      <li><a href="boka.html">Boka</a></li>
+      <li><a href="hitta.html">Hitta</a></li>
+      <li><a href="kontakta.html">Kontakta</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="card" style="max-width: 600px; margin: 40px auto; text-align: center;">
+      <h1 class="page-title" style="text-align: center;">Tack!</h1>
+      <p>Vi har tagit emot ditt meddelande och återkommer så snart som möjligt.</p>
+      <p>Har du brådskande frågor är du välkommen att ringa oss på <strong>+46-986-54 11</strong>.</p>
+      <a href="index.html" class="btn" style="display: inline-block; margin-top: 20px;">Tillbaka till startsidan</a>
+    </div>
+  </main>
+
+  <footer>
+    <address>Hotell Royal Palace &nbsp;|&nbsp; Nyagatan 42, 211 43 Malmö &nbsp;|&nbsp; +46-986-54 11</address>
+  </footer>
+
+  <script src="menu.js" defer></script>
+</body>
+</html>
